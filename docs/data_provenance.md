@@ -48,6 +48,14 @@ Each transformation is listed here as it is added.
     - **possible renames:** 1. `elastic/kibana` `reviewer-codex.md` ends 15.8 days before the near-identical `reviewer-scout.md` (cosine 0.91) starts. GHAW-H keeps one path per history and records no deletions, so a rename cannot be told apart from a new file derived from the old one.
 - Apart from the language filter, no rows are removed.
 
+## Manual validation labels (not part of GHAW-H)
+
+`validation/round1/` holds hand labels made by the authors; they transform no dataset row.
+
+- **Sample:** `sample_cases.csv`, 87 detected relations drawn by stratum (seed 261004), with the machine verdict of 2026-10-04.
+- **Coder 1:** `labels_coder1.csv`, labeled 2026-10-04. **Coder 2:** `labels_coder2.csv`, labeled 2026-12-14/15 (UTC). Both used the same frozen viewer (sha256 `fb1f4433...`) in blind mode; coder 2 had no access to coder 1's labels or to the machine verdicts before judging. Each file is the viewer's CSV export, committed unchanged.
+- **Use:** statistics use each coder's first verdict. Case C073 is excluded (display error) and "unsure" verdicts are dropped (`scripts/validation_agreement.py`).
+
 ## Upstream templates (not part of GHAW-H)
 
 To relate GHAW-H files to the templates they come from, `upstream/fetch_upstream.py` fetches, from GitHub, the template repositories that GHAW-H files declare in `source:` or import remotely. These are `githubnext/agentics`, `github/gh-aw`, `pulumi-labs/gh-aw-internal` and `Alfresco/alfresco-build-tools`; `githubnext/autoloop` has no license and `SonarSource/awesome-ai` is unavailable.

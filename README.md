@@ -2,7 +2,7 @@
 
 Replication package for a study of **relations between GitHub Agentic Workflows (GH-AW) instruction files**. The study asks how the natural-language `.md` workflow files (YAML frontmatter + Markdown body) relate to each other: across repositories, and across versions of the same file.
 
-> Status: **Stage 2, partial replication package.** It implements the full preliminary RQ1 analysis on GHAW-H v0.1.2: template relations, cross-owner relations, paragraph reuse, evolution and a first manual validation. Thresholds are provisional (see Thresholds); a second coder and the remaining threshold checks are pending.
+> Status: **Stage 2, partial replication package.** It implements the full preliminary RQ1 analysis on GHAW-H v0.1.2: template relations, cross-owner relations, paragraph reuse, evolution and a first manual validation. Thresholds are provisional (see Thresholds); the remaining threshold checks are pending.
 
 - GitHub: <https://github.com/mielEstudiando/AIGenealogy>
 - Zenodo DOI (this version): <https://doi.org/10.5281/zenodo.23164121>
@@ -61,7 +61,7 @@ uv run python scripts/rq1_numbers.py        # every reported RQ1 number + the da
 | `upstream/attribute_parents.py` | `upstream/results/` | Each file's closest earlier template, declared vs. undeclared copies, change at adoption, whether files follow template updates, siblings vs. direct copies |
 | `upstream/detect_scenarios.py` | `upstream/results/` | Paragraph reuse (partial copy, collage), similar-meaning pairs, gh-aw creator-prompt skeleton |
 | `upstream/emoji_tally.py` | `upstream/results/` | Emoji use by location, and whether copies inherited it from the template |
-| `validation_agreement.py` | `results/validation/round1_*.csv` | Agreement between manual labels (`validation/round1/`) and the automatic classification: overall, Cohen's kappa, per stratum |
+| `validation_agreement.py` | `results/validation/round1_*.csv` | Agreement of each coder with the automatic classification (overall, Cohen's kappa, per stratum) and between the two coders (`validation/round1/`) |
 | `rq1_numbers.py` | `results/rq1/numbers.csv`, `results/rq1/table_*.csv` | Collects every number reported for RQ1, with denominator, description and source file, and the counts behind each table. Reads stored results only |
 | `trace_evolution.py` | `results/evolution/*.csv` | Evolution within each file history, earlier relatives across files (same repo / same owner / other owner), whether copies follow or drift from their relative |
 
@@ -80,7 +80,7 @@ RQ1 asks how GitHub Agentic Workflows instruction files are related to each othe
 | Divergent relation: gh-aw creator-prompt skeleton; similar-meaning pairs | `upstream/detect_scenarios.py` | `results/rq1/table_skeleton.csv`, `table_convergent_bands.csv` |
 | Evolution within a file and against earlier relatives | `explore_relations.py`, `trace_evolution.py` | `results/rq1/table_version_changes.csv`, `table_relative_tracking.csv` |
 | Emoji use (descriptive) | `upstream/emoji_tally.py` | `results/rq1/table_emoji_by_attribution.csv` |
-| Consistency check of the categories (manual validation) | `validation_agreement.py` | `results/validation/round1_agreement.csv`, `round1_by_stratum.csv` |
+| Consistency check of the categories (manual validation) | `validation_agreement.py` | `results/validation/round1_agreement.csv`, `round1_by_stratum.csv`, `round1_interrater.csv` |
 
 The tables and figures in the course document are made by the authors from these files.
 
@@ -100,17 +100,19 @@ The tables and figures in the course document are made by the authors from these
 
 ## Manual validation
 
-`validation/round1/` holds the first round of manual validation (2026-10-04):
+`validation/round1/` holds the first round of manual validation:
 - **Sample:** `sample_cases.csv`, 87 detected relations drawn by stratum with seed 261004. Each row has the machine verdict.
-- **Labels:** `labels_coder1.csv`, one coder's verdicts.
+- **Labels:** `labels_coder1.csv` (coder 1, 2026-10-04) and `labels_coder2.csv` (coder 2, 2026-12-14/15), two independent coders' verdicts on the same 87 cases.
 
-**Procedure:** the coder judged each case in a side-by-side comparison viewer, in blind mode, so the machine category was hidden. The coder's first verdict was recorded before the machine verdict was shown. The viewer itself is not part of this repository.
+**Procedure:** each coder judged each case in the same frozen side-by-side comparison viewer, in blind mode, so the machine category was hidden. The first verdict was recorded before the machine verdict was shown. Coder 2 did not see coder 1's labels. The viewer itself is not part of this repository.
 
 **Exclusion:** case C073 is excluded, because the viewer showed an emptied template revision for it (a display error).
 
-**Result:** 78 of 85 compared cases agree with the machine (91.8%), Cohen's kappa 0.83.
+**Result** (binary related / not related, first verdicts):
+- **Between coders:** 82 of 85 cases agree (96.5%), Cohen's kappa 0.93. The 3 disagreements, plus 1 case coder 1 marked unsure, are all cases the machine called not related, in two strata: *creator prompt: full skeleton* (C001, C058) and *template: declared but rewritten* (C021, C041). See `results/validation/round1_disagreements.csv`.
+- **Coder 1 vs. machine:** 78 of 85 (91.8%), kappa 0.83. **Coder 2 vs. machine:** 79 of 86 (91.9%), kappa 0.83.
 - The machine verdicts in this sample follow the categories *before* the recalibration that this round motivated (see Thresholds).
-- **Agreement between two human coders is still pending.**
+- The optional relation-type field was left blank too often (coder 2: 32 of 50 related cases) to measure agreement on the type.
 
 ## Thresholds
 
@@ -120,7 +122,7 @@ Similarity thresholds are provisional and **may still change**.
 - **Partial copy (≥ 33% from one source)** and **identical = same normalized text** (`upstream/`) come from the same manual check.
 - **Other values (0.9 near-identical, 0.1 drift, 20-word stubs):** still unvalidated placeholders.
 
-A second coder and a check against declared sources (`source:`) are planned before the thresholds are fixed.
+A check against declared sources (`source:`) is planned before the thresholds are fixed.
 
 ## Citation of the dataset
 

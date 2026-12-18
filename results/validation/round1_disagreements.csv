@@ -1,0 +1,5 @@
+case_id,stratum,machine_verdict,first_verdict_c1,first_verdict_c2
+C001,creator prompt: full skeleton,not_related,related,not_related
+C021,template: declared but rewritten,not_related,related,not_related
+C041,template: declared but rewritten,not_related,unsure,related
+C058,creator prompt: full skeleton,not_related,not_related,related
