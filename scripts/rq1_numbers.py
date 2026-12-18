@@ -257,12 +257,24 @@ def validation(n: Numbers) -> None:
     p = RES / "validation" / "round1_agreement.csv"
     if not p.exists():
         return
-    a = read(p).iloc[0]
-    n.add(s, "sample_cases", int(a.cases), "stratified sample of detected relations labeled by hand", rel(p))
-    n.add(s, "coders", int(a.coders), "human coders (agreement is coder vs. machine)", rel(p))
-    n.add(s, "compared", int(a.compared), "cases compared (excludes unsure and the display-error case)", rel(p))
-    n.add(s, "agree", int(a.agree), "first verdicts agreeing with the machine", rel(p), int(a.compared))
-    n.add(s, "cohen_kappa", float(a.cohen_kappa_vs_machine), "Cohen's kappa, coder vs. machine (binary related / not related)", rel(p))
+    a = read(p).set_index("coder")
+    c1 = a.loc[1]
+    n.add(s, "sample_cases", int(c1.cases), "stratified sample of detected relations labeled by hand", rel(p))
+    n.add(s, "coders", len(a), "human coders, each blind to the machine verdict", rel(p))
+    n.add(s, "compared", int(c1.compared), "coder 1: cases compared (excludes unsure and the display-error case)", rel(p))
+    n.add(s, "agree", int(c1.agree), "coder 1: first verdicts agreeing with the machine", rel(p), int(c1.compared))
+    n.add(s, "cohen_kappa", float(c1.cohen_kappa_vs_machine), "Cohen's kappa, coder 1 vs. machine (binary related / not related)", rel(p))
+    if 2 in a.index:
+        c2 = a.loc[2]
+        n.add(s, "coder2_compared", int(c2.compared), "coder 2: cases compared (excludes unsure and the display-error case)", rel(p))
+        n.add(s, "coder2_agree", int(c2.agree), "coder 2: first verdicts agreeing with the machine", rel(p), int(c2.compared))
+        n.add(s, "coder2_cohen_kappa", float(c2.cohen_kappa_vs_machine), "Cohen's kappa, coder 2 vs. machine (binary related / not related)", rel(p))
+    q = RES / "validation" / "round1_interrater.csv"
+    if q.exists():
+        i = read(q).iloc[0]
+        n.add(s, "interrater_compared", int(i.compared), "cases both coders judged (excludes unsure by either and the display-error case)", rel(q))
+        n.add(s, "interrater_agree", int(i.agree), "first verdicts on which the two coders agree", rel(q), int(i.compared))
+        n.add(s, "interrater_cohen_kappa", float(i.cohen_kappa), "Cohen's kappa, coder 1 vs. coder 2 (binary related / not related)", rel(q))
 
 
 def main() -> None:

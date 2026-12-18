@@ -1,0 +1,88 @@
+case_id,coder,verdict,relation_type,notes,blind_at_label,labeled_at,first_verdict,first_relation_type,stratum,machine_verdict,agrees_with_machine
+C001,nico,not_related,,,true,2026-12-14T23:59:22.562Z,not_related,,creator prompt: full skeleton,not_related,true
+C002,nico,related,near-identical copy,,true,2026-12-15T00:00:06.746Z,related,near-identical copy,template: undeclared copy,related,true
+C003,nico,related,identical copy,,true,2026-12-15T00:00:32.953Z,related,identical copy,"template: declared, identical",related,true
+C004,nico,not_related,,,true,2026-12-15T00:00:47.757Z,not_related,,creator prompt: full skeleton,not_related,true
+C005,nico,related,,,true,2026-12-15T00:01:24.732Z,related,,template: undeclared copy,related,true
+C006,nico,related,identical copy,,true,2026-12-15T00:01:45.130Z,related,identical copy,"template: declared, near-identical",related,true
+C007,nico,related,identical copy,,true,2026-12-15T00:01:53.220Z,related,identical copy,template: undeclared copy,related,true
+C008,nico,related,,,true,2026-12-15T00:03:00.966Z,related,,template: declared but rewritten,not_related,false
+C009,nico,related,identical copy,,true,2026-12-15T00:03:22.837Z,related,identical copy,cross-owner pair: siblings,related,true
+C010,nico,related,,,true,2026-12-15T00:03:28.347Z,related,,cross-owner pair: siblings,related,true
+C011,nico,not_related,,,true,2026-12-15T00:03:36.538Z,not_related,,"meaning, not wording: q10",not_related,true
+C012,nico,not_related,,,true,2026-12-15T00:03:43.442Z,not_related,,near miss: no template relation (best 0.1-0.5),not_related,true
+C013,nico,related,near-identical copy,,true,2026-12-15T00:04:06.380Z,related,near-identical copy,paragraphs: collage (strict or loose),related,true
+C014,nico,not_related,,,true,2026-12-15T00:04:14.305Z,not_related,,"meaning, not wording: q10",not_related,true
+C015,nico,related,identical copy,,true,2026-12-15T00:19:03.337Z,related,identical copy,template: undeclared copy,related,true
+C016,nico,related,adapted copy,,true,2026-12-15T00:19:23.635Z,related,adapted copy,"template: declared, adapted",related,true
+C017,nico,related,,,true,2026-12-15T00:20:44.471Z,related,,paragraphs: partial copy (1 source),related,true
+C018,nico,not_related,,,true,2026-12-15T00:21:01.500Z,not_related,,"meaning, not wording: q10",not_related,true
+C019,nico,not_related,,,true,2026-12-15T00:21:16.995Z,not_related,,near miss: no template relation (best 0.1-0.5),not_related,true
+C020,nico,not_related,,,true,2026-12-15T00:21:24.547Z,not_related,,control: no template relation (best < 0.1),not_related,true
+C021,nico,not_related,,,true,2026-12-15T00:22:13.460Z,not_related,,template: declared but rewritten,not_related,true
+C022,nico,not_related,,,true,2026-12-15T00:22:29.627Z,not_related,,paragraphs: partial copy (1 source),related,false
+C023,nico,related,identical copy,,true,2026-12-15T00:22:40.580Z,related,identical copy,paragraphs: partial copy (1 source),related,true
+C024,nico,related,identical copy,,true,2026-12-15T00:22:58.209Z,related,identical copy,"template: declared, identical",related,true
+C025,nico,related,near-identical copy,,true,2026-12-15T00:23:30.536Z,related,near-identical copy,"template: declared, near-identical",related,true
+C026,nico,related,near-identical copy,,true,2026-12-15T00:23:38.444Z,related,near-identical copy,template: undeclared copy,related,true
+C027,nico,related,identical copy,,true,2026-12-15T00:23:44.115Z,related,identical copy,"template: declared, near-identical",related,true
+C028,nico,not_related,,,true,2026-12-15T00:33:19.875Z,not_related,,template: declared but rewritten,not_related,true
+C029,nico,related,identical copy,,true,2026-12-15T00:34:24.653Z,related,identical copy,template: undeclared copy,related,true
+C030,nico,related,identical copy,,true,2026-12-15T00:37:37.954Z,related,identical copy,template: undeclared copy,related,true
+C031,nico,not_related,,,true,2026-12-15T00:38:31.277Z,not_related,,control: no template relation (best < 0.1),not_related,true
+C032,nico,not_related,,,true,2026-12-15T00:38:52.468Z,not_related,,creator prompt: opener only,not_related,true
+C033,nico,related,identical copy,,true,2026-12-15T00:40:39.469Z,related,identical copy,cross-owner pair: fork / direct / mixed,related,true
+C034,nico,related,,,true,2026-12-15T00:41:21.131Z,not_related,,"meaning, not wording: q50",related,false
+C035,nico,not_related,,,true,2026-12-15T00:41:47.531Z,not_related,,creator prompt: opener only,not_related,true
+C036,nico,not_related,,,true,2026-12-15T00:43:12.885Z,not_related,,creator prompt: full skeleton,not_related,true
+C037,nico,related,,,true,2026-12-15T00:43:31.877Z,related,,template: undeclared copy,related,true
+C038,nico,not_related,,,true,2026-12-15T00:44:32.402Z,not_related,,near miss: no template relation (best 0.1-0.5),not_related,true
+C039,nico,related,,,true,2026-12-15T00:49:05.679Z,related,,cross-owner pair: siblings,related,true
+C040,nico,not_related,,,true,2026-12-15T00:49:41.533Z,not_related,,"meaning, not wording: q10",not_related,true
+C041,nico,related,,,true,2026-12-15T00:50:56.171Z,related,,template: declared but rewritten,not_related,false
+C042,nico,not_related,,,true,2026-12-15T00:51:39.150Z,not_related,,"meaning, not wording: q10",not_related,true
+C043,nico,related,,,true,2026-12-15T00:52:07.646Z,related,,"template: declared, adapted",related,true
+C044,nico,not_related,,,true,2026-12-15T00:52:30.406Z,not_related,,near miss: no template relation (best 0.1-0.5),not_related,true
+C045,nico,related,,,true,2026-12-15T00:52:44.430Z,related,,paragraphs: collage (strict or loose),related,true
+C046,nico,not_related,,,true,2026-12-15T00:53:03.509Z,not_related,,near miss: no template relation (best 0.1-0.5),not_related,true
+C047,nico,related,identical copy,,true,2026-12-15T00:53:23.852Z,related,identical copy,template: undeclared copy,related,true
+C048,nico,related,identical copy,,true,2026-12-15T00:53:32.172Z,related,identical copy,cross-owner pair: fork / direct / mixed,related,true
+C049,nico,not_related,,,true,2026-12-15T00:53:51.790Z,not_related,,paragraphs: partial copy (1 source),related,false
+C050,nico,not_related,,,true,2026-12-15T00:54:23.696Z,not_related,,"meaning, not wording: q10",not_related,true
+C051,nico,related,,,true,2026-12-15T00:54:35.502Z,related,,paragraphs: partial copy (1 source),related,true
+C052,nico,related,,,true,2026-12-15T00:54:48.164Z,related,,cross-owner pair: fork / direct / mixed,related,true
+C053,nico,related,,,true,2026-12-15T00:54:53.220Z,related,,cross-owner pair: siblings,related,true
+C054,nico,related,,,true,2026-12-15T00:55:17.412Z,related,,"template: declared, near-identical",related,true
+C055,nico,related,,,true,2026-12-15T00:55:35.125Z,related,,"template: declared, identical",related,true
+C056,nico,related,,,true,2026-12-15T00:55:59.109Z,related,,paragraphs: partial copy (1 source),related,true
+C057,nico,not_related,,,true,2026-12-15T00:56:41.687Z,not_related,,creator prompt: opener only,not_related,true
+C058,nico,related,,,true,2026-12-15T00:57:01.691Z,related,,creator prompt: full skeleton,not_related,false
+C059,nico,related,,,true,2026-12-15T00:57:12.655Z,related,,paragraphs: collage (strict or loose),related,true
+C060,nico,not_related,,,true,2026-12-15T00:57:25.722Z,not_related,,"meaning, not wording: q25",not_related,true
+C061,nico,not_related,,,true,2026-12-15T00:57:32.728Z,not_related,,template: declared but rewritten,not_related,true
+C062,nico,related,,,true,2026-12-15T00:58:25.037Z,related,,paragraphs: partial copy (1 source),related,true
+C063,nico,related,,,true,2026-12-15T00:58:36.438Z,related,,"template: declared, adapted",related,true
+C064,nico,related,,,true,2026-12-15T00:59:14.544Z,related,,template: undeclared copy,related,true
+C065,nico,related,,,true,2026-12-15T00:59:47.669Z,related,,cross-owner pair: fork / direct / mixed,related,true
+C066,nico,not_related,,,true,2026-12-15T00:59:54.766Z,not_related,,"meaning, not wording: q25",not_related,true
+C067,nico,not_related,,,true,2026-12-15T01:00:09.743Z,not_related,,"meaning, not wording: q10",not_related,true
+C068,nico,related,,,true,2026-12-15T01:00:32.957Z,related,,"template: declared, adapted",related,true
+C069,nico,not_related,,,true,2026-12-15T01:00:37.954Z,not_related,,"meaning, not wording: q10",not_related,true
+C070,nico,not_related,,,true,2026-12-15T01:00:52.834Z,not_related,,template: declared but rewritten,not_related,true
+C071,nico,related,,,true,2026-12-15T01:01:08.860Z,related,,paragraphs: partial copy (1 source),related,true
+C072,nico,related,,,true,2026-12-15T01:01:21.703Z,related,,"template: declared, adapted",related,true
+C073,nico,related,,,true,2026-12-15T01:01:30.817Z,related,,paragraphs: partial copy (1 source),related,true
+C074,nico,related,,,true,2026-12-15T01:02:41.279Z,related,,cross-owner pair: siblings,related,true
+C075,nico,related,,,true,2026-12-15T01:03:12.091Z,related,,template: declared but rewritten,not_related,false
+C076,nico,related,,,true,2026-12-15T01:03:20.740Z,related,,paragraphs: partial copy (1 source),related,true
+C077,nico,not_related,,,true,2026-12-15T01:03:25.492Z,not_related,,"meaning, not wording: q25",not_related,true
+C078,nico,not_related,,,true,2026-12-15T01:03:32.963Z,not_related,,control: no template relation (best < 0.1),not_related,true
+C079,nico,related,,,true,2026-12-15T01:03:40.962Z,related,,"template: declared, identical",related,true
+C080,nico,not_related,,,true,2026-12-15T01:03:46.277Z,not_related,,near miss: no template relation (best 0.1-0.5),not_related,true
+C081,nico,related,,,true,2026-12-15T01:04:10.174Z,related,,"template: declared, adapted",related,true
+C082,nico,not_related,,,true,2026-12-15T01:04:17.541Z,not_related,,creator prompt: full skeleton,not_related,true
+C083,nico,not_related,,,true,2026-12-15T01:04:21.390Z,not_related,,creator prompt: opener only,not_related,true
+C084,nico,not_related,,,true,2026-12-15T01:04:25.075Z,not_related,,"meaning, not wording: q25",not_related,true
+C085,nico,not_related,,,true,2026-12-15T01:04:26.965Z,not_related,,creator prompt: full skeleton,not_related,true
+C086,nico,related,,,true,2026-12-15T01:04:33.085Z,related,,cross-owner pair: siblings,related,true
+C087,nico,related,,,true,2026-12-15T01:05:21.705Z,related,,paragraphs: collage (strict or loose),related,true
